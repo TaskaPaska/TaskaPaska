@@ -10,7 +10,7 @@
 <p>
   <img src="assets/icon-kindle.svg" height="32" align="middle" />&nbsp; <a href="https://github.com/TaskaPaska/kindle-newspaper"><b>kindle-newspaper</b></a>, my own daily paper, delivered to a Kindle<br><br>
   <img src="assets/icon-bus.svg" height="32" align="middle" />&nbsp; <a href="https://github.com/TaskaPaska/tbilisi-bus-stats"><b>tbilisi-bus-stats</b></a>, predicting more accurate bus arrival times, app version coming<br><br>
-  <img src="assets/icon-vim.svg" height="32" align="middle" />&nbsp; <b>a vim game</b>, learning vim the fun way, web version coming
+  <img src="assets/icon-vim.svg" height="32" align="middle" />&nbsp; <a href="https://github.com/TaskaPaska/vim-arcade"><b>vim-arcade</b></a>, learning vim the fun way, web version coming
 </p>
 
 <a href="https://github.com/TaskaPaska/tbilisi-bus-stats"><img src="assets/did-you-know.svg" /></a>
