@@ -11,12 +11,12 @@
   <img src="assets/icon-kindle.svg" height="45" align="absmiddle" />&nbsp; <a href="https://github.com/TaskaPaska/kindle-newspaper"><b>kindle-newspaper</b></a>, my own daily paper, delivered to a Kindle
 </p>
 <p>
-  <img src="assets/icon-bus.svg" height="45" align="absmiddle" />&nbsp; <a href="https://github.com/TaskaPaska/tbilisi-bus-stats"><b>tbilisi-bus-stats</b></a>, predicting more accurate bus arrival times, app version coming
+  <img src="assets/icon-bus.svg" height="45" align="absmiddle" />&nbsp; <a href="https://github.com/TaskaPaska/tbsbus"><b>tbsbus</b></a>, more accurate bus arrival times, live at <a href="https://tbsbus.com">tbsbus.com</a>, app version coming
 </p>
 <p>
   <img src="assets/icon-vim.svg" height="45" align="absmiddle" />&nbsp; <a href="https://github.com/TaskaPaska/vim-arcade"><b>vim-arcade</b></a>, learning vim the fun way, web version coming
 </p>
 
-<a href="https://github.com/TaskaPaska/tbilisi-bus-stats"><img src="assets/did-you-know.svg" alt="Did you know that this bus predictor knows Tbilisi buses better than the timetable?" /></a>
+<a href="https://github.com/TaskaPaska/tbsbus"><img src="assets/did-you-know.svg" alt="Did you know that this bus predictor knows Tbilisi buses better than the timetable?" /></a>
 
 <img src="assets/languages.svg" alt="Most used languages: Python, Lua, TypeScript, C++, HTML, CSS" />
