@@ -16,5 +16,3 @@
 <a href="https://github.com/TaskaPaska/tbilisi-bus-stats"><img src="assets/did-you-know.svg" /></a>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TaskaPaska&layout=compact&hide_border=true&card_width=480&langs_count=6&exclude_repo=Skillwill&bg_color=0d0d0d&title_color=39ff14&text_color=c0c0c0" />
-
-📫 [LinkedIn](https://linkedin.com/in/anastasia-pilpani-298877253)
