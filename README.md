@@ -1,10 +1,5 @@
 ## hi, I'm Anastasia!
 
-<picture>
-  <source media="(max-width: 1239px)" srcset="https://raw.githubusercontent.com/TaskaPaska/TaskaPaska/main/assets/empty.svg" />
-  <img src="assets/tbilisi-night.svg" align="right" alt="Animated night view of Tbilisi, with a retro computer and a cat below" />
-</picture>
-
 <p>
   <img src="assets/userbox-data-engineer.svg" alt="This user is a data engineer." /> <img src="assets/userbox-python.svg" alt="This user writes code in Python." /><br>
   <img src="assets/userbox-tbilisi.svg" alt="This user lives in Tbilisi, Georgia." /> <img src="assets/userbox-retro.svg" alt="This user collects retro computers." />
