@@ -1,7 +1,7 @@
 ## hi, I'm Anastasia!
 
 <picture>
-  <source media="(max-width: 1239px)" srcset="assets/empty.svg" />
+  <source media="(max-width: 1239px)" srcset="https://raw.githubusercontent.com/TaskaPaska/TaskaPaska/main/assets/empty.svg" />
   <img src="assets/tbilisi-night.svg" align="right" alt="Animated night view of Tbilisi, with a retro computer and a cat below" />
 </picture>
 
