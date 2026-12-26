@@ -1,5 +1,10 @@
 ## hi, I'm Anastasia!
 
+<picture>
+  <source media="(max-width: 1239px)" srcset="assets/empty.svg" />
+  <img src="assets/tbilisi-night.svg" align="right" alt="Animated night view of Tbilisi, with a retro computer and a cat below" />
+</picture>
+
 <p>
   <img src="assets/userbox-data-engineer.svg" alt="This user is a data engineer." /> <img src="assets/userbox-python.svg" alt="This user writes code in Python." /><br>
   <img src="assets/userbox-tbilisi.svg" alt="This user lives in Tbilisi, Georgia." /> <img src="assets/userbox-retro.svg" alt="This user collects retro computers." />
@@ -19,4 +24,4 @@
 
 <a href="https://github.com/TaskaPaska/tbilisi-bus-stats"><img src="assets/did-you-know.svg" alt="Did you know that this bus predictor knows Tbilisi buses better than the timetable?" /></a>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TaskaPaska&layout=compact&border_color=c0c0c0&border_radius=0&card_width=480&langs_count=6&exclude_repo=Skillwill&bg_color=0d0d0d&title_color=39ff14&text_color=c0c0c0" />
+<img src="assets/languages.svg" alt="Most used languages: Python, Lua, TypeScript, C++, HTML, CSS" />
